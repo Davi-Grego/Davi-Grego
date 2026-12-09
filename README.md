@@ -1,70 +1,130 @@
-# 👨‍💻 Davi Silva  
+# Davi Silva
 
-🎓 Estudante de Análise e Desenvolvimento de Sistemas (ADS)  
-🔐 Estudante de Cibersegurança  
-💻 Desenvolvedor Full Stack  
+**Full Stack Developer | Software Engineering | Cybersecurity**
 
-Sou estudante de ADS com foco em desenvolvimento Full Stack e segurança da informação.  
-Tenho interesse em arquitetura de sistemas, desenvolvimento backend robusto e construção de aplicações seguras e escaláveis.
+Desenvolvedor Full Stack com foco na construção de aplicações seguras, eficientes, escaláveis e de fácil manutenção.
 
-Busco evoluir constantemente minhas habilidades técnicas, aplicando boas práticas de desenvolvimento, princípios de código limpo e fundamentos de segurança.
+Tenho interesse em engenharia de software, arquitetura de sistemas, desenvolvimento backend e infraestrutura. Busco desenvolver soluções que vão além da funcionalidade, priorizando qualidade de código, desempenho, segurança e sustentabilidade técnica.
+
+Atualmente, desenvolvo aplicações web, APIs REST, automações e projetos de infraestrutura self-hosted.
 
 ---
 
-## 🚀 Tecnologias e Ferramentas
+## 💻 Tech Stack
 
-### 💻 Linguagens
-<div style="display: inline_block"><br>
+### Linguagens
+
+<div>
   <img align="center" alt="Python" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
+  <img align="center" alt="JavaScript" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg">
   <img align="center" alt="TypeScript" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg">
-  <img align="center" alt="CSharp" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
-  <img align="center" alt="CSS" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
   <img align="center" alt="HTML5" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  
+  <img align="center" alt="CSS3" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
 </div>
 
-### ⚙️ Backend & Frameworks
-<div style="display: inline_block"><br>
-  <img align="center" alt="NestJS" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-plain.svg">
-  <img align="center" alt=".NET" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net.svg">
+### Backend
+
+<div>
+  <img align="center" alt="Node.js" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg">
+  <img align="center" alt="Express" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg">
+  <img align="center" alt="FastAPI" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg">
   <img align="center" alt="Flask" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original.svg">
 </div>
 
-### 🎨 Frontend
-<div style="display: inline_block"><br>
+### Frontend
+
+<div>
+  <img align="center" alt="React" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
+  <img align="center" alt="Next.js" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg">
+  <img align="center" alt="Tailwind CSS" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg">
   <img align="center" alt="Bootstrap" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg">
 </div>
 
-### ☁️ Cloud & DevOps
-<div style="display: inline_block"><br>
-  <img align="center" alt="GCP" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecloud/googlecloud-original.svg">
-  <img align="center" alt="Linux" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg">
-  <img align="center" alt="Git" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg">
-</div>
-
----
-
-## 🛡️ Áreas de Interesse
-
-- Desenvolvimento Backend
-- Arquitetura de Software
-- APIs REST
-- Segurança de Aplicações
-- Segurança Ofensiva e Defensiva
-- Boas práticas e Clean Code
-
----
-
-## 📊 Estatísticas
+### Banco de Dados & ORM
 
 <div>
-  <a href="https://github.com/Davi-Grego">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Davi-Grego&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Davi-Grego&layout=compact&langs_count=7&theme=tokyonight"/>
+  <img align="center" alt="PostgreSQL" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg">
+  <img align="center" alt="SQLite" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg">
+  <img align="center" alt="Prisma" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/prisma/prisma-original.svg">
+  <img align="center" alt="SQLAlchemy" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlalchemy/sqlalchemy-original.svg">
+</div>
+
+### Infraestrutura, Cloud & DevOps
+
+<div>
+  <img align="center" alt="Linux" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg">
+  <img align="center" alt="Ubuntu" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ubuntu/ubuntu-original.svg">
+  <img align="center" alt="Docker" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg">
+  <img align="center" alt="Nginx" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg">
+  <img align="center" alt="Google Cloud" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecloud/googlecloud-original.svg">
+  <img align="center" alt="Firebase" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-original.svg">
+  <img align="center" alt="Git" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg">
+  <img align="center" alt="Bash" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg">
 </div>
 
 ---
 
-## 📌 Objetivo Profissional
+## 🧩 Áreas de atuação e interesse
 
-Construir carreira como desenvolvedor Full Stack com forte base em segurança da informação, contribuindo para o desenvolvimento de sistemas seguros, escaláveis e bem estruturados.
+- Desenvolvimento Full Stack
+- Arquitetura e engenharia de software
+- Desenvolvimento e integração de APIs REST
+- Modelagem e otimização de bancos de dados
+- Automação de processos
+- Segurança de aplicações e infraestrutura
+- Performance e escalabilidade
+
+---
+
+## 🚀 Projetos
+
+### [Fluxo Serviços](https://github.com/Davi-Grego/TCC)
+
+Plataforma de contratação e gerenciamento de serviços, desenvolvida com arquitetura modular e separação de responsabilidades.
+
+**Stack:** Next.js, React, TypeScript, Tailwind CSS, Prisma, SQLite e Firebase.
+
+### Home Server
+
+Infraestrutura self-hosted para hospedagem de aplicações, armazenamento privado e monitoramento de recursos.
+
+O projeto envolve administração Linux, containerização, segurança de rede, controle de acesso, backups criptografados e recuperação de serviços.
+
+**Stack:** Ubuntu Server, Docker, Nginx, SSH, Tailscale, UFW e Restic.
+
+### Home Drive
+
+Aplicação de armazenamento privado de arquivos, desenvolvida para execução em infraestrutura própria.
+
+**Stack:** Python, FastAPI, React, Tailwind CSS, SQLite e Docker.
+
+### Home Server Dashboard
+
+Aplicação de monitoramento de infraestrutura, com indicadores de recursos computacionais, armazenamento, disponibilidade de serviços e execução de backups.
+
+---
+
+## 📐 Princípios de desenvolvimento
+
+- Clean Code
+- Separation of Concerns
+- Arquitetura modular
+- Security by Design
+- Principle of Least Privilege
+- Otimização de recursos
+- Manutenibilidade e escalabilidade
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=Davi-Grego&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Davi-Grego&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"/>
+</div>
+
+---
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=Davi-Grego&color=blue&style=flat-square&label=Profile+Views"/>
+</div>
