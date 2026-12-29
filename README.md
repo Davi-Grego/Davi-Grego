@@ -13,16 +13,16 @@
 
 ---
 
-## Sobre Mim
+## About Me
 
-- 💻 Desenvolvedor **Full Stack** com foco em aplicações seguras, eficientes, escaláveis e de fácil manutenção.
-- 🏗️ Interesse em **engenharia de software**, arquitetura de sistemas, desenvolvimento backend e infraestrutura.
-- 🛡️ Foco em entregar soluções que vão além da funcionalidade, priorizando **qualidade de código, desempenho, segurança e sustentabilidade técnica**.
-- 🚀 Atualmente desenvolvendo aplicações web, **APIs REST**, automações e projetos de **infraestrutura self-hosted**.
+- 💻 **Full Stack Developer** focused on building secure, efficient, scalable, and maintainable applications.
+- 🏗️ Interested in **software engineering**, system architecture, backend development, and infrastructure.
+- 🛡️ Committed to delivering solutions that go beyond functionality, prioritizing **code quality, performance, security, and technical sustainability**.
+- 🚀 Currently building web applications, **REST APIs**, automations, and **self-hosted infrastructure** projects.
 
 ## Technical Skills
 
-### Linguagens
+### Languages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -44,14 +44,14 @@
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 
-### Banco de Dados & ORM
+### Databases & ORM
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
 
-### Infraestrutura, Cloud & DevOps
+### Infrastructure, Cloud & DevOps
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
@@ -62,20 +62,20 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
-## Áreas de Atuação & Princípios
+## Focus Areas & Principles
 
-- Desenvolvimento Full Stack e integração de APIs REST
-- Arquitetura modular, Clean Code e Separation of Concerns
-- Modelagem e otimização de bancos de dados
-- Segurança de aplicações e infraestrutura (**Security by Design** e **Least Privilege**)
-- Automação de processos, performance e escalabilidade
+- Full Stack development and REST API integration
+- Modular architecture, Clean Code, and Separation of Concerns
+- Database modeling and optimization
+- Application and infrastructure security (**Security by Design** & **Least Privilege**)
+- Process automation, performance, and scalability
 
-## Projetos em Destaque
+## Featured Projects
 
-- **[Fluxo Serviços](https://github.com/Davi-Grego/TCC):** Plataforma de contratação e gerenciamento de serviços com arquitetura modular. *(Next.js, React, TypeScript, Tailwind CSS, Prisma, SQLite, Firebase)*
-- **Home Server:** Infraestrutura self-hosted para hospedagem, armazenamento privado e backups criptografados. *(Ubuntu Server, Docker, Nginx, SSH, Tailscale, UFW, Restic)*
-- **Home Drive:** Aplicação de armazenamento privado de arquivos em infraestrutura própria. *(Python, FastAPI, React, Tailwind CSS, SQLite, Docker)*
-- **Home Server Dashboard:** Monitoramento de recursos, armazenamento, disponibilidade de serviços e backups.
+- **[Fluxo Serviços](https://github.com/Davi-Grego/TCC):** Service contracting and management platform built with a modular architecture. *(Next.js, React, TypeScript, Tailwind CSS, Prisma, SQLite, Firebase)*
+- **Home Server:** Self-hosted infrastructure for application hosting, private storage, and encrypted backups. *(Ubuntu Server, Docker, Nginx, SSH, Tailscale, UFW, Restic)*
+- **Home Drive:** Private file storage application built to run on self-hosted infrastructure. *(Python, FastAPI, React, Tailwind CSS, SQLite, Docker)*
+- **Home Server Dashboard:** Infrastructure monitoring application tracking compute resources, storage, service availability, and backups.
 
 [![Repositories](https://img.shields.io/badge/GitHub-Explore%20My%20Repositories-181717?style=for-the-badge&logo=github)](https://github.com/Davi-Grego?tab=repositories)
 
